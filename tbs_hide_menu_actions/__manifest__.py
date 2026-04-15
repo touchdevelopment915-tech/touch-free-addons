@@ -39,8 +39,8 @@
     ],
     'assets': {
         'web.assets_backend': [
-            'tbs_hide_menu/static/src/js/*.js',
-            'tbs_hide_menu/static/src/xml/*.xml',
+            'tbs_hide_menu_actions/static/src/js/*.js',
+            'tbs_hide_menu_actions/static/src/xml/*.xml',
         ]
     },
     'installable': True,
